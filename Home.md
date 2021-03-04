@@ -22,3 +22,9 @@
 # 02/11
 ### Idag har jag modifierat både min databas och mitt ER-diagram.
 ### En ny table har lagts till som heter characters_items_relations. Denna tar hand om relationerna mellan olika karaktärer och vilka "items" de kan äga.
+
+# 02/18
+## Sportlov
+
+# 02/25
+### Idag har jag tyvärr inte kunnat jobba något då jag har haft alldeles för mycket i andra ämnen som jag var tvungen att fokusera på.
