@@ -18,3 +18,7 @@
 ### Idag har jag skapat en databas utifrån mitt ER-diagram och förbättrat min filstruktur.
 ### Alla attributen i databasen satte jag som "Not null" och attribut så som id blev "Primary key" och "Unique". Användarnamn blev också "Unique" detta blev dock inte karaktär namnen då det är ok om flera skapade karaktärer har samma namn.
 ### Angående filstrukturen så har jag förberett en mapp för css och slim filer. Dessutom skapade jag en misc fil för bilder och liknande.
+
+# 02/11
+### Idag har jag modifierat både min databas och mitt ER-diagram.
+### En ny table har lagts till som heter characters_items_relations. Denna tar hand om relationerna mellan olika karaktärer och vilka "items" de kan äga.
