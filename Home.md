@@ -28,3 +28,7 @@
 
 # 02/25
 ### Idag har jag tyvärr inte kunnat jobba något då jag har haft alldeles för mycket i andra ämnen som jag var tvungen att fokusera på.
+
+# 03/04
+### Idag har jag byggt ett skelett för min hemsida och skapat flera slim filer för kommande sidor.
+### Dessutom har jag skapat kod i ruby filen för kommande registrerings och inloggnings funktion
